@@ -1,0 +1,130 @@
+/* styles.css - Estilos para os inputs do formulário */
+
+/* Container principal para centralizar o conteúdo */
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    background-color: #f5f7f9;
+}
+
+/* Estilização do formulário */
+#curriculoForm {
+    width: 100%;
+    max-width: 700px; /* Largura máxima do formulário */
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Títulos */
+h1 {
+    color: #2c3e50;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+h3.titulo {
+    color: #3498db;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 10px;
+    margin: 25px 0 20px 0;
+    font-weight: 500;
+}
+
+/* Labels */
+label {
+    display: block;
+    font-weight: 500;
+    margin: 15px 0 5px 0;
+    color: #34495e;
+}
+
+/* Inputs e textareas - ESTILOS PRINCIPAIS */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+textarea {
+    width: 100%; /* Ocupa toda a largura disponível */
+    max-width: 100%; /* Não ultrapassa o container pai */
+    padding: 10px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 15px;
+    transition: border-color 0.3s;
+    box-sizing: border-box; /* Inclui padding na largura total */
+}
+
+/* Efeito ao focar nos campos */
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus,
+input[type="date"]:focus,
+textarea:focus {
+    border-color: #3498db;
+    outline: none;
+    box-shadow: 0 0 5px rgba(52, 152, 219, 0.3);
+}
+
+/* Textarea específica */
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* Container para agrupar campos lado a lado */
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.row > * {
+    flex: 1 1 300px; /* Campos se ajustam responsivamente */
+}
+
+/* Botões */
+button, input[type="submit"] {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+    margin-top: 15px;
+}
+
+button:hover, input[type="submit"]:hover {
+    background-color: #2980b9;
+}
+
+/* Campos dinâmicos (experiência e certificados) */
+#experiencia, #certificados {
+    margin-bottom: 10px;
+}
+
+#experiencia input, #certificados input {
+    margin-top: 5px;
+}
+
+/* Remover quebras de linha desnecessárias */
+br {
+    display: none;
+}
+
+/* Responsividade para dispositivos móveis */
+@media (max-width: 768px) {
+    #curriculoForm {
+        padding: 20px;
+    }
+    
+    .row {
+        flex-direction: column;
+        gap: 0;
+    }
+}
